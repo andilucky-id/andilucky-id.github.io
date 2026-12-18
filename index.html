@@ -1,0 +1,1325 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Andi Lucky — System Analyst & Digital Transformation</title>
+  <meta name="description" content="Portfolio of Andi Lucky, a System Analyst specializing in document management systems, workflow automation, data analytics, and end-to-end IT delivery." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --surface-2: #f1f5f9;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --accent: #0f766e;
+      --accent-hover: #115e59;
+      --accent-soft: #ccfbf1;
+      --accent-ink: #ffffff;
+      --shadow: 0 10px 30px -12px rgba(15, 23, 42, 0.12);
+      --nav-bg: rgba(248, 250, 252, 0.85);
+      --radius: 14px;
+    }
+
+    [data-theme="dark"] {
+      --bg: #0b1120;
+      --surface: #111827;
+      --surface-2: #1e293b;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --border: #1e293b;
+      --accent: #2dd4bf;
+      --accent-hover: #5eead4;
+      --accent-soft: rgba(45, 212, 191, 0.14);
+      --accent-ink: #042f2e;
+      --shadow: 0 14px 36px -14px rgba(0, 0, 0, 0.55);
+      --nav-bg: rgba(11, 17, 32, 0.85);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 84px;
+    }
+
+    body {
+      font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      transition: background-color 0.25s ease, color 0.25s ease;
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    .container {
+      width: 100%;
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 0 1.25rem;
+    }
+
+    /* Navbar */
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: var(--nav-bg);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 68px;
+      gap: 1rem;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      font-weight: 700;
+      font-size: 1rem;
+      letter-spacing: -0.02em;
+    }
+
+    .brand-badge {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      background: var(--accent);
+      color: var(--accent-ink);
+      display: grid;
+      place-items: center;
+      font-family: "JetBrains Mono", monospace;
+      font-weight: 700;
+      font-size: 0.85rem;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 0.35rem;
+      list-style: none;
+    }
+
+    .nav-links a {
+      padding: 0.45rem 0.8rem;
+      border-radius: 8px;
+      font-size: 0.92rem;
+      font-weight: 500;
+      color: var(--muted);
+      transition: all 0.2s ease;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      color: var(--accent);
+      background: var(--accent-soft);
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .icon-btn {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      display: grid;
+      place-items: center;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .icon-btn:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .menu-toggle { display: none; }
+
+    /* Hero */
+    .hero {
+      padding: 4.5rem 0 3.5rem;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.55fr 1fr;
+      gap: 2.5rem;
+      align-items: center;
+    }
+
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.35rem 0.85rem;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 0.82rem;
+      font-weight: 600;
+      margin-bottom: 1.15rem;
+    }
+
+    .status-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--accent);
+    }
+
+    h1 {
+      font-size: clamp(2.1rem, 4.4vw, 3.25rem);
+      line-height: 1.15;
+      letter-spacing: -0.03em;
+      font-weight: 800;
+      margin-bottom: 0.7rem;
+    }
+
+    .role-line {
+      font-family: "JetBrains Mono", monospace;
+      font-size: clamp(1rem, 2vw, 1.2rem);
+      color: var(--accent);
+      font-weight: 600;
+      min-height: 1.8rem;
+      margin-bottom: 1.1rem;
+    }
+
+    .cursor {
+      display: inline-block;
+      width: 2px;
+      height: 1.1em;
+      background: var(--accent);
+      margin-left: 3px;
+      vertical-align: -2px;
+      animation: blink 0.9s steps(1) infinite;
+    }
+
+    @keyframes blink { 50% { opacity: 0; } }
+
+    .hero-desc {
+      color: var(--muted);
+      font-size: 1.03rem;
+      max-width: 56ch;
+      margin-bottom: 1.75rem;
+    }
+
+    .btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      padding: 0.72rem 1.25rem;
+      border-radius: 10px;
+      font-weight: 600;
+      font-size: 0.93rem;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: var(--accent-ink);
+    }
+
+    .btn-primary:hover {
+      background: var(--accent-hover);
+      transform: translateY(-1px);
+    }
+
+    .btn-outline {
+      background: var(--surface);
+      border-color: var(--border);
+      color: var(--text);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+      transform: translateY(-1px);
+    }
+
+    .hero-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.5rem;
+      box-shadow: var(--shadow);
+    }
+
+    .avatar-row {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      margin-bottom: 1.25rem;
+      padding-bottom: 1.15rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .avatar {
+      width: 58px;
+      height: 58px;
+      border-radius: 16px;
+      background: linear-gradient(135deg, var(--accent), #0284c7);
+      color: #fff;
+      display: grid;
+      place-items: center;
+      font-family: "JetBrains Mono", monospace;
+      font-weight: 700;
+      font-size: 1.25rem;
+      flex-shrink: 0;
+    }
+
+    .avatar-meta strong { display: block; font-size: 1.05rem; }
+    .avatar-meta span { font-size: 0.85rem; color: var(--muted); }
+
+    .quick-stats {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.85rem;
+    }
+
+    .stat-box {
+      background: var(--surface-2);
+      border-radius: 10px;
+      padding: 0.8rem 0.9rem;
+    }
+
+    .stat-box .num {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: var(--accent);
+    }
+
+    .stat-box .label {
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+
+    /* Sections */
+    section {
+      padding: 3.5rem 0;
+    }
+
+    .section-head {
+      margin-bottom: 1.75rem;
+    }
+
+    .eyebrow {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 0.8rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      margin-bottom: 0.35rem;
+    }
+
+    h2 {
+      font-size: clamp(1.5rem, 2.8vw, 2rem);
+      letter-spacing: -0.025em;
+      font-weight: 700;
+    }
+
+    .section-sub {
+      color: var(--muted);
+      margin-top: 0.3rem;
+      font-size: 0.96rem;
+    }
+
+    /* Filter Chips & Tabs */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .chip {
+      padding: 0.45rem 0.95rem;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--muted);
+      font-size: 0.86rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .chip:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .chip.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: var(--accent-ink);
+    }
+
+    /* Project Cards */
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.15rem;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1rem;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.35rem;
+      transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .project-card {
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+    }
+
+    .project-card:hover {
+      transform: translateY(-3px);
+      border-color: var(--accent);
+      box-shadow: var(--shadow);
+    }
+
+    .card-tag {
+      display: inline-block;
+      align-self: flex-start;
+      padding: 0.22rem 0.65rem;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 0.74rem;
+      font-weight: 600;
+      margin-bottom: 0.75rem;
+      font-family: "JetBrains Mono", monospace;
+    }
+
+    .card h3 {
+      font-size: 1.08rem;
+      font-weight: 700;
+      margin-bottom: 0.45rem;
+      letter-spacing: -0.015em;
+    }
+
+    .card p {
+      font-size: 0.91rem;
+      color: var(--muted);
+      flex-grow: 1;
+    }
+
+    .tag-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+      margin-top: 1rem;
+    }
+
+    .mini-tag {
+      font-size: 0.75rem;
+      padding: 0.2rem 0.55rem;
+      border-radius: 6px;
+      background: var(--surface-2);
+      color: var(--muted);
+      font-weight: 500;
+    }
+
+    .card-footer-link {
+      margin-top: 0.95rem;
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--accent);
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+    }
+
+    /* Skills panel */
+    .skills-panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.5rem;
+    }
+
+    .skill-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 0.85rem;
+      margin-top: 1rem;
+    }
+
+    .skill-item {
+      background: var(--surface-2);
+      border-radius: 10px;
+      padding: 0.95rem 1rem;
+      font-size: 0.9rem;
+      font-weight: 500;
+      border-left: 3px solid var(--accent);
+    }
+
+    /* Timeline */
+    .timeline {
+      position: relative;
+      padding-left: 1.6rem;
+      display: grid;
+      gap: 1.25rem;
+    }
+
+    .timeline::before {
+      content: "";
+      position: absolute;
+      left: 6px;
+      top: 8px;
+      bottom: 8px;
+      width: 2px;
+      background: var(--border);
+    }
+
+    .tl-item {
+      position: relative;
+    }
+
+    .tl-item::before {
+      content: "";
+      position: absolute;
+      left: -1.6rem;
+      top: 1.35rem;
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      background: var(--accent);
+      border: 3px solid var(--bg);
+    }
+
+    .tl-meta {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 0.4rem;
+      margin-bottom: 0.45rem;
+    }
+
+    .tl-date {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 0.8rem;
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    .tl-company {
+      color: var(--muted);
+      font-weight: 600;
+      font-size: 0.92rem;
+      margin-bottom: 0.65rem;
+    }
+
+    .tl-bullets {
+      padding-left: 1.15rem;
+      color: var(--muted);
+      font-size: 0.92rem;
+      display: grid;
+      gap: 0.4rem;
+    }
+
+    /* Certifications */
+    .cert-date {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 0.78rem;
+      color: var(--muted);
+      margin-top: 0.6rem;
+    }
+
+    /* Contact */
+    .contact-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 2rem;
+      display: grid;
+      grid-template-columns: 1.3fr 1fr;
+      gap: 1.75rem;
+      align-items: center;
+      box-shadow: var(--shadow);
+    }
+
+    .contact-items {
+      display: grid;
+      gap: 0.75rem;
+    }
+
+    .contact-link {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      padding: 0.85rem 1rem;
+      border-radius: 10px;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      font-size: 0.9rem;
+      font-weight: 500;
+      cursor: pointer;
+      color: var(--text);
+      transition: all 0.2s ease;
+    }
+
+    .contact-link:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .copy-hint {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 0.75rem;
+      color: var(--accent);
+      flex-shrink: 0;
+    }
+
+    /* Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.62);
+      backdrop-filter: blur(4px);
+      display: none;
+      place-items: center;
+      padding: 1rem;
+      z-index: 200;
+    }
+
+    .modal-backdrop.open { display: grid; }
+
+    .modal {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      max-width: 600px;
+      width: 100%;
+      max-height: 88vh;
+      overflow-y: auto;
+      padding: 1.6rem;
+      box-shadow: var(--shadow);
+    }
+
+    .modal-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 1rem;
+      margin-bottom: 1rem;
+    }
+
+    .modal h3 { font-size: 1.3rem; }
+    .modal-section { margin-top: 1rem; }
+    .modal-section h4 {
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--accent);
+      font-family: "JetBrains Mono", monospace;
+      margin-bottom: 0.4rem;
+    }
+    .modal-section p, .modal-section li {
+      font-size: 0.93rem;
+      color: var(--muted);
+    }
+    .modal-section ul { padding-left: 1.2rem; display: grid; gap: 0.35rem; }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      left: 50%;
+      transform: translateX(-50%) translateY(20px);
+      background: var(--text);
+      color: var(--bg);
+      padding: 0.65rem 1.15rem;
+      border-radius: 999px;
+      font-size: 0.86rem;
+      font-weight: 600;
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.25s ease;
+      z-index: 300;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 1.75rem 0 2.25rem;
+      margin-top: 2rem;
+      color: var(--muted);
+      font-size: 0.86rem;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .back-top {
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    /* Scroll reveal */
+    .reveal {
+      opacity: 0;
+      transform: translateY(16px);
+      transition: opacity 0.5s ease, transform 0.5s ease;
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .reveal { opacity: 1; transform: none; transition: none; }
+      html { scroll-behavior: auto; }
+    }
+
+    /* Responsive */
+    @media (max-width: 860px) {
+      .hero-grid, .contact-box { grid-template-columns: 1fr; }
+      .grid-3 { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    @media (max-width: 640px) {
+      .grid-2, .grid-3 { grid-template-columns: 1fr; }
+      .hero { padding-top: 3rem; }
+      .menu-toggle { display: grid; }
+      .nav-links {
+        position: absolute;
+        top: 68px;
+        left: 0;
+        right: 0;
+        background: var(--surface);
+        border-bottom: 1px solid var(--border);
+        flex-direction: column;
+        align-items: stretch;
+        padding: 0.75rem 1.25rem 1rem;
+        display: none;
+      }
+      .nav-links.open { display: flex; }
+      .nav-links a { padding: 0.65rem 0.75rem; }
+    }
+  </style>
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <span class="brand-badge">AL</span>
+        <span>Andi Lucky</span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#certifications">Certifications</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeToggle" aria-label="Toggle dark mode" title="Toggle theme">
+          <span id="themeIcon">🌙</span>
+        </button>
+        <button class="icon-btn menu-toggle" id="menuToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+          ☰
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="status-pill">
+            <span class="status-dot"></span>
+            Balikpapan, East Kalimantan, Indonesia
+          </div>
+          <h1>Hi, I'm Andi Lucky.</h1>
+          <div class="role-line">
+            <span id="typedRole">System Analyst</span><span class="cursor" aria-hidden="true"></span>
+          </div>
+          <p class="hero-desc">
+            I bridge business goals with practical technology solutions across document management systems,
+            workflow automation, and data analytics—handling end-to-end delivery from requirements analysis
+            and POC to deployment and support.
+          </p>
+          <div class="btn-row">
+            <a href="#projects" class="btn btn-primary">Explore Work</a>
+            <a href="CV-Andi-Lucky-2026.pdf" class="btn btn-outline" download target="_blank" rel="noopener">Download CV (PDF)</a>
+            <a href="#contact" class="btn btn-outline">Get in Touch</a>
+          </div>
+        </div>
+
+        <aside class="hero-card reveal">
+          <div class="avatar-row">
+            <div class="avatar">AL</div>
+            <div class="avatar-meta">
+              <strong>Andi Lucky</strong>
+              <span>System Analyst · PT Astra Graphia Tbk</span>
+            </div>
+          </div>
+          <div class="quick-stats">
+            <div class="stat-box">
+              <div class="num">4+ yrs</div>
+              <div class="label">Enterprise IT delivery</div>
+            </div>
+            <div class="stat-box">
+              <div class="num">6</div>
+              <div class="label">Industries supported</div>
+            </div>
+            <div class="stat-box">
+              <div class="num">3.57</div>
+              <div class="label">B.Sc. Physics GPA (Cum Laude)</div>
+            </div>
+            <div class="stat-box">
+              <div class="num">6</div>
+              <div class="label">Verified certifications</div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="reveal">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">Selected Work</div>
+          <h2>Projects & Case Studies</h2>
+          <p class="section-sub">Filter by focus area and click any card to inspect the scope, tools, and outcomes.</p>
+        </div>
+
+        <div class="filter-bar" id="projectFilters" role="tablist" aria-label="Filter projects">
+          <button class="chip active" data-filter="all">All</button>
+          <button class="chip" data-filter="enterprise">Enterprise Systems</button>
+          <button class="chip" data-filter="workflow">Workflow & Web</button>
+          <button class="chip" data-filter="research">Hardware / R&D</button>
+        </div>
+
+        <div class="grid-2" id="projectGrid"></div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="reveal">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">Capabilities</div>
+          <h2>Skills & Toolkit</h2>
+          <p class="section-sub">Switch tabs to view core competencies across systems, data, code, and collaboration.</p>
+        </div>
+
+        <div class="filter-bar" id="skillTabs" role="tablist" aria-label="Skill categories">
+          <button class="chip active" data-skill="automation">Automation & Systems</button>
+          <button class="chip" data-skill="data">Data Analytics</button>
+          <button class="chip" data-skill="programming">Programming</button>
+          <button class="chip" data-skill="soft">Soft Skills</button>
+        </div>
+
+        <div class="skills-panel" id="skillPanel"></div>
+      </div>
+    </section>
+
+    <!-- Experience & Education -->
+    <section id="experience" class="reveal">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">Background</div>
+          <h2>Experience & Education</h2>
+        </div>
+
+        <div class="timeline">
+          <article class="card tl-item">
+            <div class="tl-meta">
+              <h3>System Analyst</h3>
+              <span class="tl-date">July 2022 – Present</span>
+            </div>
+            <div class="tl-company">PT Astra Graphia Tbk</div>
+            <ul class="tl-bullets">
+              <li>Connect business goals with technology solutions in document environments across the full project lifecycle: planning, requirements analysis, design, implementation, testing, deployment, training, and maintenance.</li>
+              <li>Supported major enterprise engagements including <strong>Bank Central Asia</strong> and <strong>Pertamina Hulu Indonesia</strong> across Seat Management (PCs, notebooks, peripherals) and Managed Print Services (multifunction devices, printers, centralized printing, and document workflow software).</li>
+              <li>Delivered digital transformation initiatives spanning Finance, Mining, Oil & Gas, Public Services, Manufacturing, and Graphic Arts using automation, data analytics, AI, and cybersecurity to reduce costs and strengthen security and productivity.</li>
+            </ul>
+          </article>
+
+          <article class="card tl-item">
+            <div class="tl-meta">
+              <h3>Bachelor of Science in Physics</h3>
+              <span class="tl-date">September 2017 – February 2022</span>
+            </div>
+            <div class="tl-company">Universitas Padjadjaran · GPA 3.57 / 4.00 (Cum Laude)</div>
+            <ul class="tl-bullets">
+              <li>Focus areas: Instrumentation Physics, Electronics, Microcontroller, and Signal Processing.</li>
+              <li><strong>Thesis:</strong> <em>Prototype Design of a Portable Brainwave Monitoring Device as a Hypnosis Assist.</em></li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certifications -->
+    <section id="certifications" class="reveal">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">Continuous Learning</div>
+          <h2>Certifications</h2>
+          <p class="section-sub">Actively building expertise in cybersecurity, document systems, data, and emerging technologies.</p>
+        </div>
+
+        <div class="filter-bar" id="certFilters" role="tablist" aria-label="Filter certifications">
+          <button class="chip active" data-cert="all">All (6)</button>
+          <button class="chip" data-cert="tech">Cybersecurity & IT</button>
+          <button class="chip" data-cert="analytics">Data & Marketing</button>
+          <button class="chip" data-cert="language">Language</button>
+        </div>
+
+        <div class="grid-3" id="certGrid"></div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="reveal">
+      <div class="container">
+        <div class="contact-box">
+          <div>
+            <div class="eyebrow">Contact</div>
+            <h2>Let's Connect</h2>
+            <p class="section-sub">
+              Open to collaborating on system integration, workflow automation, data analytics, and digital transformation initiatives.
+            </p>
+          </div>
+          <div class="contact-items">
+            <button class="contact-link" id="copyEmailBtn" type="button">
+              <span>andilucky.id@gmail.com</span>
+              <span class="copy-hint">Copy</span>
+            </button>
+            <a class="contact-link" href="https://www.linkedin.com/in/andilucky" target="_blank" rel="noopener">
+              <span>linkedin.com/in/andilucky</span>
+              <span class="copy-hint">Open ↗</span>
+            </a>
+            <a class="contact-link" href="https://github.com/andilucky-id" target="_blank" rel="noopener">
+              <span>github.com/andilucky-id</span>
+              <span class="copy-hint">Open ↗</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <span>© <span id="year"></span> Andi Lucky · Hosted on GitHub Pages</span>
+      <a href="#top" class="back-top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <!-- Project Detail Modal -->
+  <div class="modal-backdrop" id="modalBackdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal">
+      <div class="modal-head">
+        <div>
+          <span class="card-tag" id="modalCategory"></span>
+          <h3 id="modalTitle"></h3>
+        </div>
+        <button class="icon-btn" id="modalClose" aria-label="Close modal">✕</button>
+      </div>
+      <div class="modal-section">
+        <h4>Overview</h4>
+        <p id="modalSummary"></p>
+      </div>
+      <div class="modal-section">
+        <h4>Key Highlights</h4>
+        <ul id="modalHighlights"></ul>
+      </div>
+      <div class="modal-section">
+        <h4>Tools & Focus</h4>
+        <div class="tag-row" id="modalTags"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    // ---- Data grounded in CV ----
+    const projects = [
+      {
+        category: "enterprise",
+        categoryLabel: "Enterprise Systems",
+        title: "Bank Central Asia — Seat Management & MPS",
+        short: "End-to-end delivery support for large-scale PC/notebook seat management and centralized managed print & document workflows.",
+        tags: ["Seat Management", "Managed Print", "SDLC", "Finance"],
+        summary: "Supported large-scale Seat Management (PCs, notebooks, and peripherals) and Managed Print Services (multifunction devices, printers, centralized printing & document workflow software) for Bank Central Asia.",
+        highlights: [
+          "Translated stakeholder requirements into scalable document and device service designs.",
+          "Supported POC, solution demo, UAT, deployment, user training, and ongoing maintenance.",
+          "Contributed to operational cost reduction, stronger document security, and higher productivity."
+        ]
+      },
+      {
+        category: "enterprise",
+        categoryLabel: "Enterprise Systems",
+        title: "Pertamina Hulu Indonesia — Enterprise Print & Workflow",
+        short: "Modernizing printing fleets, peripherals, and centralized document workflows in a high-compliance oil & gas environment.",
+        tags: ["Oil & Gas", "DMS", "PaperCut", "UAT"],
+        summary: "Supported Seat Management and Managed Print Services operations tailored for Pertamina Hulu Indonesia's enterprise reliability and security standards.",
+        highlights: [
+          "Coordinated cross-functional implementation from requirement analysis through deployment.",
+          "Enabled centralized printing and document workflow controls supporting digital transformation.",
+          "Helped drive measurable efficiency and security improvements across day-to-day operations."
+        ]
+      },
+      {
+        category: "workflow",
+        categoryLabel: "Workflow & Web",
+        title: "Document Workflow Automation Solutions",
+        short: "Custom browser-based workflow components built with JavaScript and HTML to streamline document management processes.",
+        tags: ["JavaScript", "HTML", "Workflow Automation", "DMS"],
+        summary: "Designed and developed document workflow solutions integrating web-based interfaces with enterprise document management systems.",
+        highlights: [
+          "Mapped existing business processes to eliminate manual bottlenecks and repetitive steps.",
+          "Built lightweight JavaScript and HTML workflow utilities aligned with stakeholder needs.",
+          "Combined automation with data validation and reporting for better process visibility."
+        ]
+      },
+      {
+        category: "enterprise",
+        categoryLabel: "Enterprise Systems",
+        title: "Cross-Industry Digital Transformation",
+        short: "Advisory and solution support spanning Mining, Manufacturing, Public Services, Finance, Oil & Gas, and Graphic Arts.",
+        tags: ["Data Analytics", "AI Solutions", "Cybersecurity", "SQL / Excel"],
+        summary: "Applied automation, data analytics, AI, and cybersecurity concepts to help organizations across six industries modernize workflows.",
+        highlights: [
+          "Performed data cleaning, validation, transformation, and reporting using Excel and SQL.",
+          "Collaborated directly with technical and non-technical stakeholders across project lifecycles.",
+          "Maintained strong focus on practical adoption, security hygiene, and continuous improvement."
+        ]
+      },
+      {
+        category: "research",
+        categoryLabel: "Hardware / R&D",
+        title: "Portable Brainwave Monitoring Device (Thesis)",
+        short: "B.Sc. Physics thesis designing a portable EEG/brainwave monitoring prototype as a hypnosis assist tool.",
+        tags: ["Microcontroller", "Electronics", "Signal Processing", "C"],
+        summary: "Undergraduate thesis at Universitas Padjadjaran combining instrumentation physics, electronics, microcontrollers, and signal processing.",
+        highlights: [
+          "Designed a portable hardware prototype capturing and processing brainwave signals.",
+          "Applied C programming concepts for physics computations and instrumentation control.",
+          "Graduated with GPA 3.57/4.00 (Cum Laude)."
+        ]
+      }
+    ];
+
+    const skillsData = {
+      automation: {
+        desc: "Core focus in bridging business needs with reliable, scalable enterprise systems.",
+        items: [
+          "Workflow automation & document management system (DMS) integration",
+          "Business process analysis & continuous improvement",
+          "Full SDLC implementation (planning to maintenance)",
+          "POC, solution demo, and UAT facilitation"
+        ]
+      },
+      data: {
+        desc: "Turning operational records into clean, validated insights for decision-making.",
+        items: [
+          "Data analysis using Microsoft Excel & SQL",
+          "Data cleaning, validation, and transformation",
+          "Data visualization & executive reporting",
+          "Analytical problem-solving & KPI tracking"
+        ]
+      },
+      programming: {
+        desc: "Practical scripting and web foundations for automation and technical prototyping.",
+        items: [
+          "JavaScript & HTML for document workflow solutions",
+          "Python (foundational scripting & automation)",
+          "C for physics computations & instrumentation",
+          "Git & GitHub Pages static web deployment"
+        ]
+      },
+      soft: {
+        desc: "Working effectively between business leaders, end users, and engineering teams.",
+        items: [
+          "Problem solving & analytical thinking",
+          "Stakeholder communication (English C1 Advanced)",
+          "Cross-functional collaboration across 6 industries",
+          "Continuous learning & rapid adaptability"
+        ]
+      }
+    };
+
+    const certs = [
+      { title: "Google Cybersecurity Specialization", issuer: "Google", date: "October 2024", group: "tech" },
+      { title: "Cisco Introduction to Cybersecurity", issuer: "Cisco", date: "October 2024", group: "tech" },
+      { title: "Introduction to PaperCut", issuer: "PaperCut", date: "October 2024", group: "tech" },
+      { title: "EF SET English Certificate (C1 Advanced)", issuer: "EF SET", date: "June 2024", group: "language" },
+      { title: "RevoU Mini Course Data Analytics", issuer: "RevoU", date: "March 2022", group: "analytics" },
+      { title: "RevoU Mini Course Digital Marketing", issuer: "RevoU", date: "March 2022", group: "analytics" }
+    ];
+
+    // ---- Theme toggle ----
+    const root = document.documentElement;
+    const themeToggle = document.getElementById("themeToggle");
+    const themeIcon = document.getElementById("themeIcon");
+
+    function setTheme(theme) {
+      root.setAttribute("data-theme", theme);
+      themeIcon.textContent = theme === "dark" ? "☀️" : "🌙";
+      try { localStorage.setItem("portfolio-theme", theme); } catch (_) {}
+    }
+
+    const savedTheme = (() => {
+      try { return localStorage.getItem("portfolio-theme"); } catch (_) { return null; }
+    })();
+    const prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+    setTheme(savedTheme || (prefersDark ? "dark" : "light"));
+
+    themeToggle.addEventListener("click", () => {
+      setTheme(root.getAttribute("data-theme") === "dark" ? "light" : "dark");
+    });
+
+    // ---- Mobile menu ----
+    const menuToggle = document.getElementById("menuToggle");
+    const navLinks = document.getElementById("navLinks");
+    menuToggle.addEventListener("click", () => {
+      const open = navLinks.classList.toggle("open");
+      menuToggle.setAttribute("aria-expanded", String(open));
+    });
+    navLinks.querySelectorAll("a").forEach(a => a.addEventListener("click", () => {
+      navLinks.classList.remove("open");
+      menuToggle.setAttribute("aria-expanded", "false");
+    }));
+
+    // ---- Typing animation ----
+    const roles = ["System Analyst", "Workflow Automation", "Document Systems", "Data Analytics & AI"];
+    const typedEl = document.getElementById("typedRole");
+    let roleIdx = 0, charIdx = roles[0].length, deleting = true;
+
+    function tickTyping() {
+      const current = roles[roleIdx];
+      if (!deleting) {
+        charIdx++;
+        typedEl.textContent = current.slice(0, charIdx);
+        if (charIdx === current.length) {
+          deleting = true;
+          return setTimeout(tickTyping, 1700);
+        }
+        return setTimeout(tickTyping, 65);
+      } else {
+        charIdx--;
+        typedEl.textContent = current.slice(0, charIdx);
+        if (charIdx === 0) {
+          deleting = false;
+          roleIdx = (roleIdx + 1) % roles.length;
+          return setTimeout(tickTyping, 300);
+        }
+        return setTimeout(tickTyping, 35);
+      }
+    }
+    if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      setTimeout(tickTyping, 1600);
+    }
+
+    // ---- Render Projects + Filter ----
+    const projectGrid = document.getElementById("projectGrid");
+    function renderProjects(filter = "all") {
+      const list = filter === "all" ? projects : projects.filter(p => p.category === filter);
+      projectGrid.innerHTML = "";
+      list.forEach(p => {
+        const card = document.createElement("article");
+        card.className = "card project-card";
+        card.setAttribute("tabindex", "0");
+        card.setAttribute("role", "button");
+        card.innerHTML = `
+          <span class="card-tag">${p.categoryLabel}</span>
+          <h3>${p.title}</h3>
+          <p>${p.short}</p>
+          <div class="tag-row">${p.tags.map(t => `<span class="mini-tag">${t}</span>`).join("")}</div>
+          <span class="card-footer-link">View details →</span>
+        `;
+        card.addEventListener("click", () => openModal(p));
+        card.addEventListener("keydown", e => {
+          if (e.key === "Enter" || e.key === " ") { e.preventDefault(); openModal(p); }
+        });
+        projectGrid.appendChild(card);
+      });
+    }
+    renderProjects();
+
+    document.querySelectorAll("#projectFilters .chip").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll("#projectFilters .chip").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        renderProjects(btn.dataset.filter);
+      });
+    });
+
+    // ---- Modal ----
+    const modalBackdrop = document.getElementById("modalBackdrop");
+    const modalClose = document.getElementById("modalClose");
+    function openModal(p) {
+      document.getElementById("modalCategory").textContent = p.categoryLabel;
+      document.getElementById("modalTitle").textContent = p.title;
+      document.getElementById("modalSummary").textContent = p.summary;
+      const ul = document.getElementById("modalHighlights");
+      ul.innerHTML = "";
+      p.highlights.forEach(h => {
+        const li = document.createElement("li");
+        li.textContent = h;
+        ul.appendChild(li);
+      });
+      const tags = document.getElementById("modalTags");
+      tags.innerHTML = p.tags.map(t => `<span class="mini-tag">${t}</span>`).join("");
+      modalBackdrop.classList.add("open");
+      document.body.style.overflow = "hidden";
+      modalClose.focus();
+    }
+    function closeModal() {
+      modalBackdrop.classList.remove("open");
+      document.body.style.overflow = "";
+    }
+    modalClose.addEventListener("click", closeModal);
+    modalBackdrop.addEventListener("click", e => { if (e.target === modalBackdrop) closeModal(); });
+    document.addEventListener("keydown", e => { if (e.key === "Escape") closeModal(); });
+
+    // ---- Skills Tabs ----
+    const skillPanel = document.getElementById("skillPanel");
+    function renderSkill(key) {
+      const data = skillsData[key];
+      skillPanel.innerHTML = `
+        <p class="section-sub" style="margin-top:0;">${data.desc}</p>
+        <div class="skill-list">
+          ${data.items.map(item => `<div class="skill-item">${item}</div>`).join("")}
+        </div>
+      `;
+    }
+    renderSkill("automation");
+
+    document.querySelectorAll("#skillTabs .chip").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll("#skillTabs .chip").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        renderSkill(btn.dataset.skill);
+      });
+    });
+
+    // ---- Certifications Filter ----
+    const certGrid = document.getElementById("certGrid");
+    function renderCerts(filter = "all") {
+      const list = filter === "all" ? certs : certs.filter(c => c.group === filter);
+      certGrid.innerHTML = list.map(c => `
+        <article class="card">
+          <span class="card-tag">${c.issuer}</span>
+          <h3>${c.title}</h3>
+          <div class="cert-date">${c.date}</div>
+        </article>
+      `).join("");
+    }
+    renderCerts();
+
+    document.querySelectorAll("#certFilters .chip").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll("#certFilters .chip").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        renderCerts(btn.dataset.cert);
+      });
+    });
+
+    // ---- Copy Email + Toast ----
+    const toast = document.getElementById("toast");
+    let toastTimer;
+    function showToast(msg) {
+      toast.textContent = msg;
+      toast.classList.add("show");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => toast.classList.remove("show"), 2400);
+    }
+
+    document.getElementById("copyEmailBtn").addEventListener("click", async () => {
+      const email = "andilucky.id@gmail.com";
+      try {
+        await navigator.clipboard.writeText(email);
+        showToast("Copied " + email);
+      } catch (_) {
+        showToast(email);
+      }
+    });
+
+    // ---- Scroll reveal & active nav ----
+    const sections = document.querySelectorAll("main section[id]");
+    const navAnchors = document.querySelectorAll(".nav-links a");
+
+    const revealObserver = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) entry.target.classList.add("visible");
+      });
+    }, { threshold: 0.12 });
+    document.querySelectorAll(".reveal").forEach(el => revealObserver.observe(el));
+
+    const navObserver = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          navAnchors.forEach(a => a.classList.toggle("active", a.getAttribute("href") === "#" + entry.target.id));
+        }
+      });
+    }, { rootMargin: "-35% 0px -55% 0px" });
+    sections.forEach(s => navObserver.observe(s));
+
+    // ---- Footer Year ----
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
