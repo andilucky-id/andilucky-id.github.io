@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Andi Lucky — System Analyst & Digital Transformation</title>
-  <meta name="description" content="Portfolio of Andi Lucky, a System Analyst specializing in document management systems, workflow automation, data analytics, and end-to-end IT delivery." />
+  <title>Andi Lucky — System Analyst & Pre-Sales Consultant</title>
+  <meta name="description" content="Portfolio of Andi Lucky, System Analyst & Pre-Sales Consultant specializing in end-to-end document solution hardware and software, workflow automation, MPS, and data analytics." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
@@ -20,8 +20,10 @@
       --accent-hover: #115e59;
       --accent-soft: #ccfbf1;
       --accent-ink: #ffffff;
+      --gold: #b45309;
+      --gold-soft: #fef3c7;
       --shadow: 0 10px 30px -12px rgba(15, 23, 42, 0.12);
-      --nav-bg: rgba(248, 250, 252, 0.85);
+      --nav-bg: rgba(248, 250, 252, 0.86);
       --radius: 14px;
     }
 
@@ -36,8 +38,10 @@
       --accent-hover: #5eead4;
       --accent-soft: rgba(45, 212, 191, 0.14);
       --accent-ink: #042f2e;
+      --gold: #fbbf24;
+      --gold-soft: rgba(251, 191, 36, 0.14);
       --shadow: 0 14px 36px -14px rgba(0, 0, 0, 0.55);
-      --nav-bg: rgba(11, 17, 32, 0.85);
+      --nav-bg: rgba(11, 17, 32, 0.86);
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -59,7 +63,7 @@
 
     .container {
       width: 100%;
-      max-width: 1080px;
+      max-width: 1100px;
       margin: 0 auto;
       padding: 0 1.25rem;
     }
@@ -90,6 +94,7 @@
       font-weight: 700;
       font-size: 1rem;
       letter-spacing: -0.02em;
+      white-space: nowrap;
     }
 
     .brand-badge {
@@ -108,17 +113,18 @@
     .nav-links {
       display: flex;
       align-items: center;
-      gap: 0.35rem;
+      gap: 0.2rem;
       list-style: none;
     }
 
     .nav-links a {
-      padding: 0.45rem 0.8rem;
+      padding: 0.42rem 0.72rem;
       border-radius: 8px;
-      font-size: 0.92rem;
+      font-size: 0.88rem;
       font-weight: 500;
       color: var(--muted);
       transition: all 0.2s ease;
+      white-space: nowrap;
     }
 
     .nav-links a:hover,
@@ -155,7 +161,7 @@
 
     /* Hero */
     .hero {
-      padding: 4.5rem 0 3.5rem;
+      padding: 4.5rem 0 3.25rem;
     }
 
     .hero-grid {
@@ -175,7 +181,7 @@
       color: var(--accent);
       font-size: 0.82rem;
       font-weight: 600;
-      margin-bottom: 1.15rem;
+      margin-bottom: 1.1rem;
     }
 
     .status-dot {
@@ -186,20 +192,20 @@
     }
 
     h1 {
-      font-size: clamp(2.1rem, 4.4vw, 3.25rem);
-      line-height: 1.15;
+      font-size: clamp(2.15rem, 4.4vw, 3.25rem);
+      line-height: 1.14;
       letter-spacing: -0.03em;
       font-weight: 800;
-      margin-bottom: 0.7rem;
+      margin-bottom: 0.65rem;
     }
 
     .role-line {
       font-family: "JetBrains Mono", monospace;
-      font-size: clamp(1rem, 2vw, 1.2rem);
+      font-size: clamp(0.98rem, 2vw, 1.18rem);
       color: var(--accent);
       font-weight: 600;
       min-height: 1.8rem;
-      margin-bottom: 1.1rem;
+      margin-bottom: 1.05rem;
     }
 
     .cursor {
@@ -216,8 +222,8 @@
 
     .hero-desc {
       color: var(--muted);
-      font-size: 1.03rem;
-      max-width: 56ch;
+      font-size: 1.01rem;
+      max-width: 58ch;
       margin-bottom: 1.75rem;
     }
 
@@ -295,7 +301,7 @@
     }
 
     .avatar-meta strong { display: block; font-size: 1.05rem; }
-    .avatar-meta span { font-size: 0.85rem; color: var(--muted); }
+    .avatar-meta span { display: block; font-size: 0.84rem; color: var(--muted); line-height: 1.4; }
 
     .quick-stats {
       display: grid;
@@ -323,11 +329,11 @@
 
     /* Sections */
     section {
-      padding: 3.5rem 0;
+      padding: 3.35rem 0;
     }
 
     .section-head {
-      margin-bottom: 1.75rem;
+      margin-bottom: 1.65rem;
     }
 
     .eyebrow {
@@ -349,7 +355,7 @@
     .section-sub {
       color: var(--muted);
       margin-top: 0.3rem;
-      font-size: 0.96rem;
+      font-size: 0.95rem;
     }
 
     /* Filter Chips & Tabs */
@@ -357,7 +363,7 @@
       display: flex;
       flex-wrap: wrap;
       gap: 0.5rem;
-      margin-bottom: 1.5rem;
+      margin-bottom: 1.45rem;
     }
 
     .chip {
@@ -366,7 +372,7 @@
       border: 1px solid var(--border);
       background: var(--surface);
       color: var(--muted);
-      font-size: 0.86rem;
+      font-size: 0.85rem;
       font-weight: 600;
       cursor: pointer;
       transition: all 0.2s ease;
@@ -383,16 +389,16 @@
       color: var(--accent-ink);
     }
 
-    /* Project Cards */
+    /* Grids & Cards */
     .grid-2 {
       display: grid;
       grid-template-columns: repeat(2, 1fr);
       gap: 1.15rem;
     }
 
-    .grid-3 {
+    .grid-auto {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
+      grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
       gap: 1rem;
     }
 
@@ -417,6 +423,11 @@
       box-shadow: var(--shadow);
     }
 
+    .award-featured {
+      border-color: var(--gold);
+      background: linear-gradient(135deg, var(--surface) 60%, var(--gold-soft));
+    }
+
     .card-tag {
       display: inline-block;
       align-self: flex-start;
@@ -430,8 +441,13 @@
       font-family: "JetBrains Mono", monospace;
     }
 
+    .card-tag.gold {
+      background: var(--gold-soft);
+      color: var(--gold);
+    }
+
     .card h3 {
-      font-size: 1.08rem;
+      font-size: 1.07rem;
       font-weight: 700;
       margin-bottom: 0.45rem;
       letter-spacing: -0.015em;
@@ -479,7 +495,7 @@
 
     .skill-list {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(225px, 1fr));
       gap: 0.85rem;
       margin-top: 1rem;
     }
@@ -532,7 +548,7 @@
       flex-wrap: wrap;
       justify-content: space-between;
       gap: 0.4rem;
-      margin-bottom: 0.45rem;
+      margin-bottom: 0.35rem;
     }
 
     .tl-date {
@@ -546,7 +562,7 @@
       color: var(--muted);
       font-weight: 600;
       font-size: 0.92rem;
-      margin-bottom: 0.65rem;
+      margin-bottom: 0.7rem;
     }
 
     .tl-bullets {
@@ -554,15 +570,29 @@
       color: var(--muted);
       font-size: 0.92rem;
       display: grid;
-      gap: 0.4rem;
+      gap: 0.5rem;
     }
 
-    /* Certifications */
+    .tl-bullets strong {
+      color: var(--text);
+    }
+
+    /* Sub-headers inside sections */
+    .sub-heading {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      color: var(--muted);
+      margin: 2.25rem 0 1rem;
+    }
+
+    /* Meta / date text */
     .cert-date {
       font-family: "JetBrains Mono", monospace;
       font-size: 0.78rem;
       color: var(--muted);
-      margin-top: 0.6rem;
+      margin-top: 0.65rem;
     }
 
     /* Contact */
@@ -629,7 +659,7 @@
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: 16px;
-      max-width: 600px;
+      max-width: 620px;
       width: 100%;
       max-height: 88vh;
       overflow-y: auto;
@@ -645,10 +675,10 @@
       margin-bottom: 1rem;
     }
 
-    .modal h3 { font-size: 1.3rem; }
+    .modal h3 { font-size: 1.25rem; line-height: 1.3; }
     .modal-section { margin-top: 1rem; }
     .modal-section h4 {
-      font-size: 0.82rem;
+      font-size: 0.8rem;
       text-transform: uppercase;
       letter-spacing: 0.06em;
       color: var(--accent);
@@ -725,12 +755,6 @@
     /* Responsive */
     @media (max-width: 860px) {
       .hero-grid, .contact-box { grid-template-columns: 1fr; }
-      .grid-3 { grid-template-columns: repeat(2, 1fr); }
-    }
-
-    @media (max-width: 640px) {
-      .grid-2, .grid-3 { grid-template-columns: 1fr; }
-      .hero { padding-top: 3rem; }
       .menu-toggle { display: grid; }
       .nav-links {
         position: absolute;
@@ -747,6 +771,11 @@
       .nav-links.open { display: flex; }
       .nav-links a { padding: 0.65rem 0.75rem; }
     }
+
+    @media (max-width: 640px) {
+      .grid-2 { grid-template-columns: 1fr; }
+      .hero { padding-top: 3rem; }
+    }
   </style>
 </head>
 <body>
@@ -761,6 +790,7 @@
         <li><a href="#projects">Projects</a></li>
         <li><a href="#skills">Skills</a></li>
         <li><a href="#experience">Experience</a></li>
+        <li><a href="#awards">Awards</a></li>
         <li><a href="#certifications">Certifications</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
@@ -783,16 +813,17 @@
         <div>
           <div class="status-pill">
             <span class="status-dot"></span>
-            Balikpapan, East Kalimantan, Indonesia
+            Balikpapan Branch (East & North Kalimantan) · Indonesia
           </div>
           <h1>Hi, I'm Andi Lucky.</h1>
           <div class="role-line">
-            <span id="typedRole">System Analyst</span><span class="cursor" aria-hidden="true"></span>
+            <span id="typedRole">System Analyst | Pre-Sales Consultant</span><span class="cursor" aria-hidden="true"></span>
           </div>
           <p class="hero-desc">
-            I bridge business goals with practical technology solutions across document management systems,
-            workflow automation, and data analytics—handling end-to-end delivery from requirements analysis
-            and POC to deployment and support.
+            4+ years at PT Astra Graphia Tbk delivering Pre-Sales, System Implementation, and Post-Sales
+            across end-to-end document solution hardware and software—helping enterprises cut costs,
+            boost productivity, and advance digital transformation with automation, AI, data analytics,
+            and cybersecurity.
           </p>
           <div class="btn-row">
             <a href="#projects" class="btn btn-primary">Explore Work</a>
@@ -803,28 +834,29 @@
 
         <aside class="hero-card reveal">
           <div class="avatar-row">
-            <img class="avatar" src="profile.png" alt="Andi Lucky" style="object-fit:cover;">
+            <div class="avatar">AL</div>
             <div class="avatar-meta">
               <strong>Andi Lucky</strong>
-              <span>System Analyst · PT Astra Graphia Tbk</span>
+              <span>System Analyst | Pre-Sales Consultant</span>
+              <span>PT Astra Graphia Tbk</span>
             </div>
           </div>
           <div class="quick-stats">
             <div class="stat-box">
               <div class="num">4+ yrs</div>
-              <div class="label">Enterprise IT delivery</div>
+              <div class="label">Pre-Sales & IT delivery</div>
             </div>
             <div class="stat-box">
               <div class="num">6</div>
               <div class="label">Industries supported</div>
             </div>
             <div class="stat-box">
-              <div class="num">3.57</div>
-              <div class="label">B.Sc. Physics GPA (Cum Laude)</div>
+              <div class="num">7</div>
+              <div class="label">Certifications</div>
             </div>
             <div class="stat-box">
-              <div class="num">6</div>
-              <div class="label">Verified certifications</div>
+              <div class="num">4</div>
+              <div class="label">Honors & Awards</div>
             </div>
           </div>
         </aside>
@@ -837,13 +869,13 @@
         <div class="section-head">
           <div class="eyebrow">Selected Work</div>
           <h2>Projects & Case Studies</h2>
-          <p class="section-sub">Filter by focus area and click any card to inspect the scope, tools, and outcomes.</p>
+          <p class="section-sub">Filter by focus area and click any card to view scope, responsibilities, and outcomes.</p>
         </div>
 
         <div class="filter-bar" id="projectFilters" role="tablist" aria-label="Filter projects">
           <button class="chip active" data-filter="all">All</button>
-          <button class="chip" data-filter="enterprise">Enterprise Systems</button>
-          <button class="chip" data-filter="workflow">Workflow & Web</button>
+          <button class="chip" data-filter="enterprise">Enterprise & MPS</button>
+          <button class="chip" data-filter="workflow">Workflow & Automation</button>
           <button class="chip" data-filter="research">Hardware / R&D</button>
         </div>
 
@@ -856,15 +888,15 @@
       <div class="container">
         <div class="section-head">
           <div class="eyebrow">Capabilities</div>
-          <h2>Skills & Toolkit</h2>
-          <p class="section-sub">Switch tabs to view core competencies across systems, data, code, and collaboration.</p>
+          <h2>Skills & Languages</h2>
+          <p class="section-sub">Explore competencies across pre-sales consulting, technical delivery, analytics, and communication.</p>
         </div>
 
         <div class="filter-bar" id="skillTabs" role="tablist" aria-label="Skill categories">
-          <button class="chip active" data-skill="automation">Automation & Systems</button>
-          <button class="chip" data-skill="data">Data Analytics</button>
-          <button class="chip" data-skill="programming">Programming</button>
-          <button class="chip" data-skill="soft">Soft Skills</button>
+          <button class="chip active" data-skill="presales">Pre-Sales & Delivery</button>
+          <button class="chip" data-skill="technical">Systems & Technical</button>
+          <button class="chip" data-skill="data">Data & Business</button>
+          <button class="chip" data-skill="communication">Communication & Languages</button>
         </div>
 
         <div class="skills-panel" id="skillPanel"></div>
@@ -882,29 +914,57 @@
         <div class="timeline">
           <article class="card tl-item">
             <div class="tl-meta">
-              <h3>System Analyst</h3>
+              <h3>System Analyst – End-to-end Document Solution</h3>
               <span class="tl-date">July 2022 – Present</span>
             </div>
-            <div class="tl-company">PT Astra Graphia Tbk</div>
+            <div class="tl-company">PT Astra Graphia Tbk · Balikpapan Branch (East & North Kalimantan)</div>
             <ul class="tl-bullets">
-              <li>Connect business goals with technology solutions in document environments across the full project lifecycle: planning, requirements analysis, design, implementation, testing, deployment, training, and maintenance.</li>
-              <li>Supported major enterprise engagements including <strong>Bank Central Asia</strong> and <strong>Pertamina Hulu Indonesia</strong> across Seat Management (PCs, notebooks, peripherals) and Managed Print Services (multifunction devices, printers, centralized printing, and document workflow software).</li>
-              <li>Delivered digital transformation initiatives spanning Finance, Mining, Oil & Gas, Public Services, Manufacturing, and Graphic Arts using automation, data analytics, AI, and cybersecurity to reduce costs and strengthen security and productivity.</li>
+              <li><strong>Pre-Sales:</strong> Partner with sales as technical expert for hardware (FUJIFILM A3 & A4 office and production multifunction devices) and document software (print management, workflow automation, and DMS)—leading technical presentations, assessments, SOW development, solution design, POCs, and product demos.</li>
+              <li><strong>Implementation & Delivery:</strong> Configure and install multifunction devices and document solution software, deploy device monitoring tools, coordinate UAT validation, deliver BAST/Handover, and train end users for smooth adoption.</li>
+              <li><strong>Post-Sales:</strong> Protect customer satisfaction and SLA compliance via proactive courtesy calls, on-site and remote troubleshooting, and ongoing solution research and enhancements.</li>
+              <li><strong>Business Support & Projects:</strong> Produce branch data analysis and reports for business decisions and support IT project management across Finance, Mining, Oil & Gas, Public Services, Manufacturing, and Graphic Arts—including Bank Central Asia and Pertamina Hulu Indonesia.</li>
             </ul>
           </article>
 
           <article class="card tl-item">
             <div class="tl-meta">
-              <h3>Bachelor of Science in Physics</h3>
-              <span class="tl-date">September 2017 – February 2022</span>
+              <h3>Laboratory Assistant</h3>
+              <span class="tl-date">Feb 2019 – Aug 2020</span>
+            </div>
+            <div class="tl-company">Universitas Padjadjaran · Computational & Instrumentation Physics Laboratories</div>
+            <ul class="tl-bullets">
+              <li>Assisted undergraduate physics students with laboratory experiments, data acquisition, technical presentations, and laboratory reports.</li>
+              <li>Evaluated and assessed student performance across computational and instrumentation coursework.</li>
+            </ul>
+          </article>
+
+          <article class="card tl-item">
+            <div class="tl-meta">
+              <h3>Bachelor of Science, Physics</h3>
+              <span class="tl-date">2017 – Feb 2022</span>
             </div>
             <div class="tl-company">Universitas Padjadjaran · GPA 3.57 / 4.00 (Cum Laude)</div>
             <ul class="tl-bullets">
-              <li>Focus areas: Instrumentation Physics, Electronics, Microcontroller, and Signal Processing.</li>
+              <li>Focus areas: Instrumentation Physics, Electronic Instrumentation, Signal Processing, and Medical Instrumentation.</li>
               <li><strong>Thesis:</strong> <em>Prototype Design of a Portable Brainwave Monitoring Device as a Hypnosis Assist.</em></li>
             </ul>
           </article>
         </div>
+      </div>
+    </section>
+
+    <!-- Honors, Awards & Organizations -->
+    <section id="awards" class="reveal">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">Recognition & Leadership</div>
+          <h2>Honors, Awards & Organizations</h2>
+        </div>
+
+        <div class="grid-2" id="awardGrid"></div>
+
+        <div class="sub-heading">Organizations</div>
+        <div class="grid-2" id="orgGrid"></div>
       </div>
     </section>
 
@@ -914,17 +974,17 @@
         <div class="section-head">
           <div class="eyebrow">Continuous Learning</div>
           <h2>Certifications</h2>
-          <p class="section-sub">Actively building expertise in cybersecurity, document systems, data, and emerging technologies.</p>
+          <p class="section-sub">Credentials spanning AI, cybersecurity, print management, data analytics, marketing, and English.</p>
         </div>
 
         <div class="filter-bar" id="certFilters" role="tablist" aria-label="Filter certifications">
-          <button class="chip active" data-cert="all">All (6)</button>
-          <button class="chip" data-cert="tech">Cybersecurity & IT</button>
+          <button class="chip active" data-cert="all">All (7)</button>
+          <button class="chip" data-cert="tech">AI, IT & Security</button>
           <button class="chip" data-cert="analytics">Data & Marketing</button>
           <button class="chip" data-cert="language">Language</button>
         </div>
 
-        <div class="grid-3" id="certGrid"></div>
+        <div class="grid-auto" id="certGrid"></div>
       </div>
     </section>
 
@@ -936,7 +996,8 @@
             <div class="eyebrow">Contact</div>
             <h2>Let's Connect</h2>
             <p class="section-sub">
-              Open to collaborating on system integration, workflow automation, data analytics, and digital transformation initiatives.
+              Open to collaborating on system analysis, pre-sales solution consulting, managed print &
+              document workflow automation, data analytics, and digital transformation initiatives.
             </p>
           </div>
           <div class="contact-items">
@@ -993,11 +1054,11 @@
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
   <script>
-    // ---- Data grounded in CV ----
+    // ---- Projects (2027 CV + custom edits preserved) ----
     const projects = [
       {
         category: "enterprise",
-        categoryLabel: "Enterprise Systems · Jun 2025 – Present",
+        categoryLabel: "Enterprise & MPS · Jun 2025 – Present",
         title: "Managed Print Services (MPS) - Pertamina Regional 3 Kalimantan (PHM, PHSS, PHKT, PEP)",
         short: "Supporting MPS software and multifunction device deployment to centralize printing and document workflows across Pertamina Hulu Indonesia Regional 3 (PHM, PHSS, PHKT, PEP).",
         tags: ["Oil & Gas", "MPS", "Document Workflow", "Multifunction Devices", "Deployment"],
@@ -1010,11 +1071,11 @@
       },
       {
         category: "workflow",
-        categoryLabel: "Workflow & Web · Nov 2023 – Present",
+        categoryLabel: "Workflow & Automation · Nov 2023 – Present",
         title: "Simple Automation Document Workflow - PT Kaltim Prima Coal",
         short: "Personalized department-level document workflows automating scanning, OCR-based file naming, and SharePoint uploads for PT Kaltim Prima Coal.",
         tags: ["Workflow Automation", "OCR", "SharePoint", "Document Management", "Digital Archiving"],
-        summary: "Nov 2023 – Present. Designed personalized document workflows tailored to each department's specific document types at PT Kaltim Prima Coal, enabling effortless scanning, automated document naming through OCR processing, and uploads to SharePoint for accurate digital archiving.",
+        summary: "Nov 2023 – Present. Designed and implemented personalized document workflows tailored to each department's specific document types at PT Kaltim Prima Coal, enabling effortless scanning, automated document naming through OCR processing, and uploads to SharePoint for accurate digital archiving.",
         highlights: [
           "Tailored document workflows to each department's specific document types for streamlined intake and processing.",
           "Enabled effortless scanning, automated document naming via OCR processing, and uploading of documents to SharePoint.",
@@ -1022,64 +1083,139 @@
         ]
       },
       {
-        category: "research",
-        categoryLabel: "Hardware / R&D",
-        title: "Portable Brainwave Monitoring Device (Thesis)",
-        short: "B.Sc. Physics thesis designing a portable EEG/brainwave monitoring prototype as a hypnosis assist tool.",
-        tags: ["Microcontroller", "Electronics", "Signal Processing", "C"],
-        summary: "Undergraduate thesis at Universitas Padjadjaran combining instrumentation physics, electronics, microcontrollers, and signal processing.",
+        category: "enterprise",
+        categoryLabel: "Enterprise & MPS",
+        title: "Seat Management & MPS — Bank Central Asia & Pertamina Hulu Indonesia",
+        short: "Large-scale enterprise delivery across PCs, notebooks, peripherals, multifunction devices, card printers, scanners, and centralized printing systems.",
+        tags: ["Seat Management", "Managed Print", "FUJIFILM", "Pre-Sales & SLA"],
+        summary: "Supported large-scale Seat Management (PCs, notebooks, and peripherals) and Managed Print Services (multifunction devices, card printers, scanners, and centralized printing & delivery service system) engagements for Bank Central Asia and Pertamina Hulu Indonesia.",
         highlights: [
-          "Designed a portable hardware prototype capturing and processing brainwave signals.",
-          "Applied C programming concepts for physics computations and instrumentation control.",
-          "Graduated with GPA 3.57/4.00 (Cum Laude)."
+          "Connected stakeholder goals to scalable hardware and software solutions covering assessments, demos, SOW, POC, and UAT.",
+          "Deployed device monitoring software, coordinated BAST/Handover, trained end users, and supported post-sales SLA compliance.",
+          "Helped drive cost reduction, improved document security, higher productivity, and digital transformation."
+        ]
+      },
+      {
+        category: "enterprise",
+        categoryLabel: "Enterprise & MPS · Cross-Industry",
+        title: "Cross-Industry Document Solutions & Branch Analytics",
+        short: "Pre-sales consulting, digital transformation advisory, and Excel business reporting across six industries in East & North Kalimantan.",
+        tags: ["Pre-Sales", "Data Analytics", "Excel", "AI & Security"],
+        summary: "Supported clients across Finance, Mining, Oil & Gas, Public Services, Manufacturing, and Graphic Arts from Astragraphia's Balikpapan Branch.",
+        highlights: [
+          "Led business-technical presentations covering FUJIFILM A3 & A4 office/production MFDs, print management, workflow automation, and DMS.",
+          "Produced branch data analysis and reports supporting operational and business decisions.",
+          "Applied emerging concepts in AI, cybersecurity, automation, and analytics to enhance efficiency and resilience."
+        ]
+      },
+      {
+        category: "research",
+        categoryLabel: "Hardware / R&D · Thesis",
+        title: "Portable Brainwave Monitoring Device (B.Sc. Thesis)",
+        short: "Universitas Padjadjaran Physics thesis designing a portable brainwave monitoring prototype as a hypnosis assist tool.",
+        tags: ["Instrumentation", "Electronics", "Signal Processing", "C / Arduino"],
+        summary: "Undergraduate thesis completing the Bachelor of Science in Physics at Universitas Padjadjaran (GPA 3.57/4.00, Cum Laude), integrating instrumentation physics, electronic instrumentation, signal processing, and medical instrumentation.",
+        highlights: [
+          "Designed a portable prototype device capturing and processing brainwave signals as a hypnosis assist.",
+          "Applied embedded instrumentation and C programming fundamentals for data acquisition and computation.",
+          "Complements earlier work as Laboratory Assistant for the Computational and Instrumentation Physics Laboratories."
         ]
       }
     ];
 
+    // ---- Skills & Languages ----
     const skillsData = {
-      automation: {
-        desc: "Core focus in bridging business needs with reliable, scalable enterprise systems.",
+      presales: {
+        desc: "End-to-end IT delivery lifecycle from customer discovery through SLA-backed post-sales operations.",
         items: [
-          "Workflow automation & document management system (DMS) integration",
-          "Business process analysis & continuous improvement",
-          "Full SDLC implementation (planning to maintenance)",
-          "POC, solution demo, and UAT facilitation"
+          "Pre-Sales & Solution Consulting (presentations, demos, POC, SOW)",
+          "Implementation, Testing (UAT), BAST/Handover & User Training",
+          "Post-Sales & SLA Delivery (courtesy calls, on-site & remote support)",
+          "Basic SDLC Understanding & IT Project Management"
+        ]
+      },
+      technical: {
+        desc: "Practical technical foundation supporting hardware/software integration, troubleshooting, and automation.",
+        items: [
+          "System Analysis, Problem Solving & Solution Development",
+          "Basic SQL, VB, HTML, Arduino & C Programming",
+          "Basic IT Networking",
+          "Document Management Systems (DMS), MPS & Device Monitoring"
         ]
       },
       data: {
-        desc: "Turning operational records into clean, validated insights for decision-making.",
+        desc: "Turning operational records into clear insights for branch and stakeholder decision-making.",
         items: [
-          "Data analysis using Microsoft Excel & SQL",
-          "Data cleaning, validation, and transformation",
-          "Data visualization & executive reporting",
-          "Analytical problem-solving & KPI tracking"
+          "Excel Data Analysis & Reports for Business Decisions",
+          "Analytical Thinking & Detail-Oriented Execution",
+          "Data Cleaning, Validation & Operational Tracking",
+          "Workflow Efficiency & Cost-Reduction Assessment"
         ]
       },
-      programming: {
-        desc: "Practical scripting and web foundations for automation and technical prototyping.",
+      communication: {
+        desc: "Connecting business users with engineering and principal teams clearly across languages.",
         items: [
-          "JavaScript & HTML for document workflow solutions",
-          "Python (foundational scripting & automation)",
-          "C for physics computations & instrumentation",
-          "Git & GitHub Pages static web deployment"
-        ]
-      },
-      soft: {
-        desc: "Working effectively between business leaders, end users, and engineering teams.",
-        items: [
-          "Problem solving & analytical thinking",
-          "Stakeholder communication (English C1 Advanced)",
-          "Cross-functional collaboration across 6 industries",
-          "Continuous learning & rapid adaptability"
+          "Communication Bridging Users & IT Stakeholders",
+          "Teamwork & Cross-Functional Coordination",
+          "Indonesian — Native / Bilingual Proficiency",
+          "English — Limited Working Proficiency · EF SET 63/100 (C1 Advanced)"
         ]
       }
     };
 
+    // ---- Honors & Awards ----
+    const awards = [
+      {
+        featured: true,
+        badge: "2026 · Company Recognition",
+        title: "Platinum Awards 2026",
+        issuer: "PT Astra Graphia Tbk",
+        desc: "Awarded to outstanding employees who make significant contributions in their roles, recognizing performance against predetermined company criteria."
+      },
+      {
+        featured: false,
+        badge: "2021 · 1st Place",
+        title: "1st Place — YouTube Creative Video",
+        issuer: "Nuclear: Green and Sustainable Energy Festival 2021",
+        desc: "Issued by Universitas Bangka Belitung in collaboration with PT ThorCon Power Indonesia."
+      },
+      {
+        featured: false,
+        badge: "October 2020 · Funded Grant",
+        title: "Fully Funded Proposal — PKM-KC 2020",
+        issuer: "Ministry of Education and Culture, Republic of Indonesia",
+        desc: "Selected under Program Kreativitas Mahasiswa Karsa Cipta (PKM-KC) for innovation proposal funding."
+      },
+      {
+        featured: false,
+        badge: "April 2019 · Finalist",
+        title: "Finalist — MARSS#6 (Paper Competition)",
+        issuer: "KSI MIST FMIPA Universitas Negeri Yogyakarta",
+        desc: "Issued by UKM Kelompok Studi Ilmiah MIPA Scientist (KSI MIST) FMIPA Universitas Negeri Yogyakarta."
+      }
+    ];
+
+    // ---- Organizations ----
+    const orgs = [
+      {
+        date: "Jun 2020 – Dec 2023",
+        title: "Fellowship of Pajajaran Physical Society (PPS)",
+        desc: "Independent, not-for-profit organization focused on sharing physics knowledge and its benefits for the community through webinars and Interesting Fact Time initiatives."
+      },
+      {
+        date: "Jan 2019 – Dec 2019",
+        title: "Head of Physics English Conversation Club and Course (PECC HIFI)",
+        desc: "Led the English community supporting physics students in everyday English practice, organizing English Basic Training as well as TOEFL Training and Tests."
+      }
+    ];
+
+    // ---- Certifications (7) ----
     const certs = [
-      { title: "Google Cybersecurity Specialization", issuer: "Google", date: "October 2024", group: "tech" },
-      { title: "Cisco Introduction to Cybersecurity", issuer: "Cisco", date: "October 2024", group: "tech" },
-      { title: "Introduction to PaperCut", issuer: "PaperCut", date: "October 2024", group: "tech" },
-      { title: "EF SET English Certificate (C1 Advanced)", issuer: "EF SET", date: "June 2024", group: "language" },
+      { title: "Belajar Dasar AI", issuer: "Dicoding Indonesia", date: "January 2025", group: "tech" },
+      { title: "Google Cybersecurity Specialization", issuer: "Google", date: "November 2024", group: "tech" },
+      { title: "Cisco Introduction to Cybersecurity", issuer: "Cisco", date: "November 2024", group: "tech" },
+      { title: "PaperCut (Introduction, Sales & Tech Foundation Certified)", issuer: "PaperCut Software", date: "Oct 2024", group: "tech" },
+      { title: "EF SET English Certificate 63/100 (C1 Advanced)", issuer: "EF Standard English Test", date: "June 2024", group: "language" },
       { title: "RevoU Mini Course Data Analytics", issuer: "RevoU", date: "March 2022", group: "analytics" },
       { title: "RevoU Mini Course Digital Marketing", issuer: "RevoU", date: "March 2022", group: "analytics" }
     ];
@@ -1118,7 +1254,12 @@
     }));
 
     // ---- Typing animation ----
-    const roles = ["System Analyst", "Workflow Automation", "Document Systems", "Data Analytics & AI"];
+    const roles = [
+      "System Analyst | Pre-Sales Consultant",
+      "End-to-End Document Solutions & MPS",
+      "Workflow Automation & OCR",
+      "AI, Cybersecurity & Data Analytics"
+    ];
     const typedEl = document.getElementById("typedRole");
     let roleIdx = 0, charIdx = roles[0].length, deleting = true;
 
@@ -1129,9 +1270,9 @@
         typedEl.textContent = current.slice(0, charIdx);
         if (charIdx === current.length) {
           deleting = true;
-          return setTimeout(tickTyping, 1700);
+          return setTimeout(tickTyping, 1800);
         }
-        return setTimeout(tickTyping, 65);
+        return setTimeout(tickTyping, 55);
       } else {
         charIdx--;
         typedEl.textContent = current.slice(0, charIdx);
@@ -1140,11 +1281,11 @@
           roleIdx = (roleIdx + 1) % roles.length;
           return setTimeout(tickTyping, 300);
         }
-        return setTimeout(tickTyping, 35);
+        return setTimeout(tickTyping, 30);
       }
     }
     if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-      setTimeout(tickTyping, 1600);
+      setTimeout(tickTyping, 1700);
     }
 
     // ---- Render Projects + Filter ----
@@ -1195,8 +1336,7 @@
         li.textContent = h;
         ul.appendChild(li);
       });
-      const tags = document.getElementById("modalTags");
-      tags.innerHTML = p.tags.map(t => `<span class="mini-tag">${t}</span>`).join("");
+      document.getElementById("modalTags").innerHTML = p.tags.map(t => `<span class="mini-tag">${t}</span>`).join("");
       modalBackdrop.classList.add("open");
       document.body.style.overflow = "hidden";
       modalClose.focus();
@@ -1220,7 +1360,7 @@
         </div>
       `;
     }
-    renderSkill("automation");
+    renderSkill("presales");
 
     document.querySelectorAll("#skillTabs .chip").forEach(btn => {
       btn.addEventListener("click", () => {
@@ -1229,6 +1369,24 @@
         renderSkill(btn.dataset.skill);
       });
     });
+
+    // ---- Render Awards & Organizations ----
+    document.getElementById("awardGrid").innerHTML = awards.map(a => `
+      <article class="card ${a.featured ? "award-featured" : ""}">
+        <span class="card-tag ${a.featured ? "gold" : ""}">${a.badge}</span>
+        <h3>${a.title}</h3>
+        <div class="tl-company" style="margin-bottom:0.45rem;">${a.issuer}</div>
+        <p>${a.desc}</p>
+      </article>
+    `).join("");
+
+    document.getElementById("orgGrid").innerHTML = orgs.map(o => `
+      <article class="card">
+        <span class="card-tag">${o.date}</span>
+        <h3>${o.title}</h3>
+        <p>${o.desc}</p>
+      </article>
+    `).join("");
 
     // ---- Certifications Filter ----
     const certGrid = document.getElementById("certGrid");
@@ -1280,7 +1438,7 @@
       entries.forEach(entry => {
         if (entry.isIntersecting) entry.target.classList.add("visible");
       });
-    }, { threshold: 0.12 });
+    }, { threshold: 0.1 });
     document.querySelectorAll(".reveal").forEach(el => revealObserver.observe(el));
 
     const navObserver = new IntersectionObserver(entries => {
